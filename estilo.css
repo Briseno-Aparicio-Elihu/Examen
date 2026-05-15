@@ -1,0 +1,154 @@
+body {
+
+    background-color: #f5f5f5;
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+}
+
+/* Encabezado */
+
+.encabezado {
+
+    background-color: #6A0032;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 35px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.encabezado h1 {
+
+    margin: 0;
+
+    font-size: 40px;
+}
+
+.encabezado p {
+
+    margin-top: 10px;
+
+    font-size: 18px;
+}
+
+/* Contenedor */
+
+.contenedor {
+
+    width: 90%;
+
+    margin: auto;
+
+    margin-top: 30px;
+}
+
+/* Tarjetas */
+
+.tarjeta {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+
+    color: #6A0032;
+
+    margin-bottom: 20px;
+}
+
+/* Tabla */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+table th {
+
+    background-color: #6A0032;
+
+    color: white;
+
+    padding: 14px;
+}
+
+table td {
+
+    border: 1px solid #ccc;
+
+    padding: 12px;
+
+    text-align: center;
+}
+
+/* Imagenes */
+
+img {
+
+    width: 100%;
+
+    border-radius: 12px;
+
+    margin-top: 20px;
+}
+
+/* Estadisticas */
+
+.estadisticas {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.caja {
+
+    flex: 1;
+
+    background: #f8f8f8;
+
+    padding: 20px;
+
+    border-left: 6px solid #6A0032;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+.caja h3 {
+
+    color: #6A0032;
+}
+
+/* Footer */
+
+.footer {
+
+    background-color: #6A0032;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
